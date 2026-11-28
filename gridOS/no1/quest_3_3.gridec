@@ -1,0 +1,76 @@
+HEADS AAAAAB
+
+// using right' and left' as a state variable.
+// ' means that we are we already layed a wall down at
+// the edges. No need to do so again, saving steps. 
+
+START ****** SETUP ****** SRRDDD
+SETUP ****** RIGHT ****** SSRRSS
+
+RIGHT #_____ BREAK_DOWN ****** SSSSUU
+RIGHT #==___ RIGHT #~~*** RRRRSS
+RIGHT ~~#___ RIGHT ****** RRRRSS
+RIGHT #=#___ RIGHT *~**** RRRRSS
+RIGHT ~##___ RIGHT ****** RRRRSS
+RIGHT ~#=___ RIGHT **~*** RRRRSS
+RIGHT #~#___ RIGHT ****** RRRRSS
+RIGHT ###___ RIGHT ****** RRRRSS
+RIGHT ##=___ RIGHT **~___ RRRRSS
+RIGHT #~=___ RIGHT **~___ RRRRSS
+RIGHT ~~=___ RIGHT' **~~|| RRRRDD
+RIGHT |_____ RIGHT ****** RRRRSS
+RIGHT ______ RIGHT ****** RRRRSS
+RIGHT __~___ RIGHT ****** RRRRSS
+RIGHT _~____ RIGHT ****** RRRRSS
+RIGHT ~_____ RIGHT ****** RRRRSS
+RIGHT _~~___ RIGHT ****** RRRRSS
+RIGHT ~~~___ RIGHT' ***~|| RRRRDD
+RIGHT ~~____ RIGHT ****** RRRRSS
+RIGHT __|___ BREAK_DOWN ****** SSSSUU
+RIGHT ~#____ BREAK_DOWN ****** SSSSUU
+RIGHT ##____ BREAK_DOWN ****** SSSSUU
+
+LEFT ~_____ LEFT ****** LLLLSS
+LEFT _~____ LEFT ****** LLLLSS
+LEFT __~___ LEFT ****** LLLLSS
+LEFT ~_|___ LEFT ****** LLLLSS
+LEFT _|_*__ LEFT ****** LLLLSS
+LEFT __|___ LEFT ****** LLLLSS
+LEFT ______ LEFT ****** LLLLSS
+LEFT _~~___ LEFT ****** LLLLSS
+LEFT ~~____ LEFT ****** LLLLSS
+LEFT |_____ BREAK_DOWN ****** SSSSUU
+LEFT ~~~___ LEFT' ***~|| LLLLDD
+LEFT |_~___ BREAK_DOWN ****** SSSSUU
+
+RIGHT' ~~=___ RIGHT' **~~__ RRRRSS
+RIGHT' ~~#___ RIGHT' ****** RRRRSS
+RIGHT' ~#=___ RIGHT' **~*** RRRRSS
+RIGHT' #~#___ RIGHT' ****** RRRRSS
+RIGHT' #~=___ RIGHT' **~*** RRRRSS
+RIGHT' ~##___ RIGHT' ******  RRRRSS
+RIGHT' ###___ RIGHT' ****** RRRRSS
+RIGHT' ##=___ RIGHT' **~*** RRRRSS
+RIGHT' ~#_|__ LEFT ****** DDDDSS
+RIGHT' ##_|__ LEFT ****** DDDDSS
+RIGHT' __|___ LEFT ****** DDDDSS
+RIGHT' ~~~___ RIGHT' ***~** RRRRSS
+RIGHT' ~~____ RIGHT' ****** RRRRSS
+RIGHT' ~_____ RIGHT' ****** RRRRSS
+RIGHT' ______ RIGHT' ****** RRRRSS
+RIGHT' _~____ RIGHT' ****** RRRRSS
+RIGHT' __~___ RIGHT' ****** RRRRSS
+RIGHT' _~~___ RIGHT' ****** RRRRSS
+
+LEFT' ~~~___ LEFT' ***~__ LLLLSS
+LEFT' _~~___ LEFT' ****** LLLLSS
+LEFT' |_~___ RIGHT ****** DDDDSS
+LEFT' __~___ LEFT' ****** LLLLSS
+LEFT' ______ LEFT' ****** LLLLSS
+LEFT' |_____ RIGHT ****** DDDDSS
+LEFT' ~_____ LEFT' ****** LLLLSS
+LEFT' ~~____ LEFT' ****** LLLLSS
+LEFT' _~____ LEFT' ****** LLLLSS
+
+BREAK_DOWN ****|| BREAK_DOWN ****__ SSSSUU
+BREAK_DOWN ****## STOP ****** SSSSSS
