@@ -1,0 +1,14 @@
+HEADS AA 
+
+START ** MAIN ** SR 
+
+MAIN #| MAIN ** DD
+MAIN #= MAIN ** RR
+MAIN == MAIN ** RR
+MAIN =| LEFT |_ LL
+MAIN __ STOP ** SS
+
+LEFT =| LEFT ** LL
+LEFT == LEFT ** LL
+LEFT #| MAIN ** DD 
+LEFT #= MAIN ** DD

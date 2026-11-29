@@ -1,0 +1,40 @@
+HEADS AA
+
+START ** MAIN ** SD
+
+MAIN ## RIGHT ** RR 
+MAIN #_ STOP ** SS 
+
+RIGHT ## RIGHT ** RR 
+RIGHT == RIGHT ** RR 
+RIGHT =| FIX_TOP |* RS
+RIGHT || LEFT ** SS 
+RIGHT |= FIX_BOT *| SR
+RIGHT #_ GO_BACK ** UU 
+
+FIX_TOP =| FIX_TOP _* RS
+FIX_TOP || LEFT _* LS
+
+FIX_BOT |= FIX_BOT *_ SR
+FIX_BOT || LEFT *_ SL
+
+LEFT |_ LEFT ** SL 
+LEFT _| LEFT ** LS
+LEFT || LEFT ** LL
+LEFT == LEFT ** LL
+LEFT ## RIGHT ** DD
+
+GO_BACK ## RIGHT' ** RR
+GO_BACK _# STOP ** SS
+
+RIGHT' == RIGHT' ** RR
+RIGHT' =| FIX_RIGHT' |* RS
+RIGHT' || LEFT' ** LL
+
+FIX_RIGHT' =| FIX_RIGHT' _* RS
+FIX_RIGHT' || LEFT' _* LS
+
+LEFT' _| LEFT' ** LS
+LEFT' || LEFT' ** LL
+LEFT' == LEFT' ** LL
+LEFT' ## GO_BACK ** UU
