@@ -1,0 +1,34 @@
+HEADS AAAA
+
+START .... SETUP **** SRDD
+
+SETUP **** RIGHT **** SSSR
+
+RIGHT ...@ RIGHT +*** RRRR
+RIGHT ..@@ RIGHT +*** RRRR
+RIGHT ..@. DOWN ++** DDDD
+RIGHT +@+. RIGHT **** RRRR
+RIGHT @@.. RIGHT **+* RRRR
+RIGHT @... UP *+++ UUUU
+RIGHT ..+@ RIGHT +*** RRRR
+RIGHT +_+_ DOWN **** LLLL
+
+LEFT ++@. LEFT **** LLLL
+LEFT .+.@ DOWN +*** DDDD
+LEFT ..__ END ++** LLLL
+LEFT ++.@ DOWN **** DDDD
+LEFT ..@. LEFT *+** LLLL
+LEFT ...@ DOWN ++** DDDD
+
+DOWN @... RIGHT *+*+ RRRR
+DOWN @+.+ LEFT **+* DDDD
+DOWN .@.@ DOWN +*** DDDD
+DOWN .@.. DOWN_CURL_RIGHT +*++ RRRR
+DOWN ++@. DOWN ***+ DDDD
+DOWN @+@. DOWN ***+ DDDD
+DOWN @+.. LEFT **** DDDD
+
+DOWN_CURL_RIGHT @.+. DOWN ***+ DDDD
+UP ..@+ RIGHT **** RRRR
+
+END .+__ STOP +*** SSSS
